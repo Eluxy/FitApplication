@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.FitApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false
+        </item> <!-- тёмные иконки часов и батареи -->
+        <item name="android:fitsSystemWindows">true</item>
+
+        <!-- Ключевая строчка — разрешаем контент залезать под вырез и статус-бар -->
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+
+        <!-- Дополнительно (на некоторых Samsung/Xiaomi обязательно) -->
+        <item name="android:windowTranslucentStatus">false</item>
+    </style>
+
+    <style name="Theme.FitApplication" parent="Base.Theme.FitApplication" />
+
+    <style name="ThemeOverlay.FitApplication.FullscreenContainer" parent="">
+        <item name="fullscreenBackgroundColor">@color/light_blue_600</item>
+        <item name="fullscreenTextColor">@color/light_blue_A200</item>
+    </style>
+</resources>

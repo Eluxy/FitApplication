@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">APP</string>
+    <string name="chalenge_btn">Челенджи</string>
+    <string name="leaderbord_btn">Лидерборд</string>
+    <string name="achive_btn">Заслуги</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+    <string name="profile_text">Аккаунт</string>
+    <string name="friends_text">Товарищи</string>
+    <string name="settings_text">Настройки</string>
+    <string name="achivments_text">Достижения</string>
+    <string name="language_text">Язык</string>
+    <string name="notification_text">Уведомление</string>
+    <string name="theme">Тема приложения</string>
+    <string name="confidentiality">Конфиденциальность</string>
+    <string name="aboutApp_text">О прриложении</string>
+    <string name="logOut_text">Выйти из аккаунта</string>
+    <string name="trainig_text">Тренировки</string>
+    <string name="start_training_text">Начать тренировку</string>
+    <string name="globalLeader_text">Глобальные</string>
+    <string name="devices_text">Носимые устройства</string>
+    <string name="connectDevice_text">Подключить устройство</string>
+    <string name="statistics_text">Статистика</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_web_client_id">949548682161-6pn3saf2d4dbll9eps795u7r4b4k34l2.apps.googleusercontent.com</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Основной бежевый круг -->
+    <solid android:color="@color/light_beige" />
+
+    <!-- Белая обводка (как на твоём скрине) -->
+    <stroke
+        android:width="6dp"
+        android:color="@color/white" />
+
+    <!-- Опционально: лёгкая тень -->
+    <padding
+        android:left="4dp"
+        android:top="4dp"
+        android:right="4dp"
+        android:bottom="4dp" />
+</shape>

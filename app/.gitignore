@@ -1,0 +1,36 @@
+# Android Studio / IntelliJ IDEA
+.idea/
+!.idea/.gitignore      # если хочешь закоммитить свой .gitignore внутри .idea
+*.iws
+*.iml
+*.ipr
+
+# Gradle
+.gradle/
+build/
+local.properties
+/.gradle/
+
+# Google Services
+google-services.json
+app/google-services.json
+
+# Captures (скриншоты из Android Studio)
+captures/
+
+# Native builds (NDK, CMake)
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Другие временные файлы
+*.tmp
+*.bak
+*.swp
+*~.nib

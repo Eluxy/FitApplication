@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <!-- Основные экраны нижней панели -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.fitapplication.HomeFragment"
+        android:label="Главная" />
+
+    <fragment
+        android:id="@+id/nav_training"
+        android:name="com.example.fitapplication.TrainingFragment"
+        android:label="Тренировки" />
+
+    <fragment
+        android:id="@+id/nav_challenges"
+        android:name="com.example.fitapplication.ChallengesFragment"
+        android:label="Челленджи" />
+
+    <fragment
+        android:id="@+id/nav_device"
+        android:name="com.example.fitapplication.DeviceFragment"
+        android:label="Устройства" />
+
+
+</navigation>

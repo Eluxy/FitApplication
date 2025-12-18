@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <rotate
+            android:fromDegrees="-90"
+            android:toDegrees="-90">
+            <shape
+                android:shape="ring"
+                android:innerRadius="94dp"
+                android:thickness="16dp"
+                android:useLevel="true">
+                <solid android:color="#CF3012" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

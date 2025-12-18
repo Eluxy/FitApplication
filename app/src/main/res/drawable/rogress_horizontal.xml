@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Фон (бежевый или серый, как у тебя в приложении) -->
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp"/>
+            <solid android:color="#E8D5B5"/>   <!-- бежевый фон -->
+            <stroke android:width="4dp" android:color="#B71C1C"/> <!-- красная рамка по краям -->
+        </shape>
+    </item>
+
+    <!-- Заполнение (красное) -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="20dp"/>
+                <solid android:color="#D32F2F"/>   <!-- ярко-красный 80-х -->
+            </shape>
+        </clip>
+    </item>
+
+</layer-list>

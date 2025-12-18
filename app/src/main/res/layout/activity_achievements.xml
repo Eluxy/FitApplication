@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="@color/main_beige">
+
+    <!-- Верхняя плашка -->
+    <FrameLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:background="@drawable/rounded_background"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/rimma"
+            android:text="ДОСТИЖЕНИЯ"
+            android:textColor="@color/black"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- Большая карточка с достижениями -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="340dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        app:cardCornerRadius="32dp"
+        app:cardBackgroundColor="@color/light_beige"
+        app:cardElevation="12dp"
+        app:layout_constraintTop_toBottomOf="@id/top_bar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="32dp"
+            android:paddingBottom="40dp">
+
+            <!-- Сетка 5 × 4 = 20 кружков -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Строка 1 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginBottom="24dp">
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                </LinearLayout>
+
+                <!-- Строка 2 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginBottom="24dp">
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                </LinearLayout>
+
+                <!-- Строка 3 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginBottom="24dp">
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                </LinearLayout>
+
+                <!-- Строка 4 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center">
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                    <View android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/gray_circle" android:layout_marginHorizontal="9dp"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
